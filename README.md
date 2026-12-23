@@ -2,7 +2,7 @@
 
 ![BaseLauncher](wallpapers/1.9.png)
 
-**Sitio web oficial:** [https://baselauncher.site.je/](https://baselauncher.pages.dev/)
+**Sitio web oficial:** [https://baselauncher.pages.dev/](https://baselauncher.pages.dev/)
 
 ---
 
